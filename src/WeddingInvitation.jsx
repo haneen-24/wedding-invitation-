@@ -13,7 +13,7 @@ import {
   ArrowDownIcon,
   ChevronRight,
 } from "lucide-react";
-import img from "./assets/jeremy-wong-weddings-K8KiCHh4WU4-unsplash.jpg";
+import img from "./assets/WhatsApp Image 2026-05-03 at 6.45.04 PM.jpeg";
 
 const scrollRevealVariants = {
   hidden: { opacity: 0, y: 50 },
@@ -63,7 +63,7 @@ export default function WeddingInvitation() {
     <div className="min-h-screen bg-[#FDFBF7] font-serif text-gray-800 selection:bg-[#F3EEE0] relative">
       <audio
         ref={audioRef}
-        src="/assets/leberch-invitation-wedding-375839.mp3"
+        src="/assets/WhatsApp Audio 2026-05-03 at 6.56.23 PM.mp3"
         loop
         preload="auto"
         className="fixed inset-0 w-0 h-0 opacity-0 pointer-events-none z-[-1]"
@@ -96,9 +96,9 @@ export default function WeddingInvitation() {
               </p>
 
               <h1 className="font-alexbrush text-5xl md:text-6xl text-[#2D2D2D] mb-8 leading-tight">
-                Ahmed <br />
+                Omar <br />
                 <span className="text-[#BDAA7D]">&</span> <br />
-                Fatma
+                MennaTallah
               </h1>
 
               <div className="w-12 h-[1px] bg-[#BDAA7D] mx-auto mb-12" />
@@ -172,11 +172,14 @@ export default function WeddingInvitation() {
                   transition={{ duration: 1.8 }}
                   className="text-6xl w-55 text-center font-serif mb-6 ml-3 leading-tight"
                 >
-                  Ahmed & Fatma
+                  Omar
+                  <br/ >
+                  <span>&</span> <br/ >
+                   Menna
                 </motion.h1>
                 <div className="h-[1px] w-16 bg-white/60 mx-auto mb-6" />
                 <p className="tracking-[0.3em] text-sm font-light uppercase">
-                  Friday, July 10th 2026
+                  Saturday, May 23 rd 2026
                 </p>
                 <motion.div
                   animate={{ y: [0, 10, 0] }}
@@ -197,12 +200,12 @@ export default function WeddingInvitation() {
             >
               <Sparkles className="mx-auto mb-6 text-[#BDAA7D]" size={28} />
               <h2 className="text-3xl font-serif mb-6 text-[#2D2D2D]">
-                Crystal Palace Hall
+                Solo Plaza 
               </h2>
               <p className="text-gray-500 italic leading-relaxed mb-10 text-sm">
-                Police Union Club - Salah Salem
+                أمام نادي القضاة - بجوار كوبري مبارك اول طريق كفر المصيلحة 
                 <br />
-                Behind Police Mosque - Gate 1
+                Shebin El-Kom, Egypt
               </p>
               <div className="grid grid-cols-2 gap-6">
                 <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#EAE3D2]">
@@ -211,7 +214,7 @@ export default function WeddingInvitation() {
                     Date
                   </p>
                   <p className="text-sm font-bold text-[#2D2D2D]">
-                    July 10, 2026
+                    May 23, 2026
                   </p>
                 </div>
                 <div className="bg-white p-6 rounded-2xl shadow-sm border border-[#EAE3D2]">
@@ -220,7 +223,7 @@ export default function WeddingInvitation() {
                     Time
                   </p>
                   <p className="text-sm font-bold text-[#2D2D2D]">
-                    04:00 - 07:00 PM
+                    08:00 PM
                   </p>
                 </div>
               </div>
@@ -242,22 +245,25 @@ export default function WeddingInvitation() {
               </motion.div>
 
               <ProgramItem
-                time="04:00 PM"
+                time="08:00 PM"
                 title="Guest Arrival"
                 subtitle="Welcome & Registration"
                 icon={Users}
               />
               <ProgramItem
+                time="09:00 PM"
                 title="Marriage Ceremony"
                 subtitle="The official signing"
                 icon={Heart}
               />
               <ProgramItem
+                time="10:00 PM"
                 title="Drink and Dessert"
                 subtitle="Fine dining experience"
                 icon={Utensils}
               />
               <ProgramItem
+                time="11:00 PM"
                 title="Celebration"
                 subtitle="Music & family photos"
                 icon={Music}
@@ -276,7 +282,7 @@ export default function WeddingInvitation() {
               </div>
               <div className="rounded-[2rem] overflow-hidden shadow-xl h-80 border-8 border-white mb-8 grayscale hover:grayscale-0 transition-all duration-1000">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3452.923!2d31.273636!3d30.055393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAzJzE5LjQiTiAzMcKwMTYnMjUuMSJF!5e0!3m2!1sen!2seg!4v1620000000000"
+                  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2988.6650914834786!2d31.0102392!3d30.547325!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7d7bdf833d99f%3A0x5c4250d6e7a5f312!2z2YLYsdmK2Kkg2LPZiNmE2YjYqNmE2KfYstinIC0gU29sb1BsYXph!5e1!3m2!1sen!2seg!4v1777825992285!5m2!1sen!2seg"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -285,7 +291,7 @@ export default function WeddingInvitation() {
                 />
               </div>
               <a
-                href="https://maps.google.com/?q=30.055393,31.273636"
+                href="https://maps.app.goo.gl/vpBmtcSdbAEYLGqB7"
                 target="_blank"
                 rel="noreferrer"
                 className="w-full p-5 bg-[#2D2D2D] text-[#F5F1E6] rounded-2xl font-bold tracking-[0.2em] flex items-center justify-center gap-3 shadow-lg"
@@ -326,13 +332,15 @@ export default function WeddingInvitation() {
                 See you there!
               </motion.p>
               <p className="text-[10px] text-gray-300 uppercase tracking-[0.6em]">
-                Ahmed & Fatma 2026
+                Omar <br />
+                <span className="text-[#BDAA7D]">&</span> <br />
+                Menna
               </p>
             </footer>
 
             <audio
               ref={audioRef}
-              src="/assets/leberch-invitation-wedding-375839.mp3"
+              src="/assets/music.mp3"
               loop
               preload="auto"
               className="fixed inset-0 w-0 h-0 opacity-0 pointer-events-none z-[-1]"
