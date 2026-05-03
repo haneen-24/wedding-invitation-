@@ -63,7 +63,7 @@ export default function WeddingInvitation() {
     <div className="min-h-screen bg-[#FDFBF7] font-serif text-gray-800 selection:bg-[#F3EEE0] relative">
       <audio
         ref={audioRef}
-        src="/assets/WhatsApp Audio 2026-05-03 at 6.56.23 PM.mp3"
+        src="/assets/music.mp3"
         loop
         preload="auto"
         className="fixed inset-0 w-0 h-0 opacity-0 pointer-events-none z-[-1]"
@@ -338,12 +338,9 @@ export default function WeddingInvitation() {
               </p>
             </footer>
 
-            <audio
-              ref={audioRef}
-              src="/assets/music.mp3"
-              loop
-              preload="auto"
-              className="fixed inset-0 w-0 h-0 opacity-0 pointer-events-none z-[-1]"
+            <audio ref={audioRef} src="/assets/music.mp3"
+            loop preload="auto"
+            className="fixed inset-0 w-0 h-0 opacity-0 pointer-events-none z-[-1]"
             />
           </motion.main>
         )}
